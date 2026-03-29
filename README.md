@@ -1,14 +1,11 @@
 # centrality
 
-Graph centrality measures - degree, betweenness, closeness, eigenvector, and PageRank
+centrality - Graph centrality: degree, betweenness, closeness, PageRank.
+
+Zero-dependency, single-file Python CLI.
 
 ## Usage
 
 ```bash
-python3 centrality.py --help
+python3 centrality.py
 ```
-
-## Features
-
-- Zero dependencies (Python 3.8+ stdlib only)
-- Single file implementation
